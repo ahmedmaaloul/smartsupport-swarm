@@ -1,0 +1,9 @@
+crewai
+langchain_community
+langchain_openai
+litellm
+fastapi
+uvicorn
+websockets
+apscheduler
+fastapi-sso

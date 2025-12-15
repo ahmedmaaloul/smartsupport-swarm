@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartSupport Swarm // COMMAND CENTER</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="overlay"></div>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <span class="icon">🤖</span> SMART SUPPORT <span class="highlight">SWARM</span>
+            </div>
+            <div class="status-bar">
+                <span class="status-indicator online"></span> SYSTEM ONLINE
+            </div>
+        </header>
+
+        <main>
+            <!-- Left Panel: Input & Agents -->
+            <section class="panel control-panel">
+                <h2>Input Signal</h2>
+                <div class="input-area">
+                    <textarea id="customerInput">Bonjour, je suis furieux, ma commande CMD123 n'est toujours pas arrivée !</textarea>
+                    <button id="launchBtn" onclick="startSwarm()">INITIATE SEQUENCE</button>
+                </div>
+
+                <h2>Active Agents</h2>
+                <div class="agents-grid">
+                    <div class="agent-card" id="agent-triage">
+                        <div class="agent-icon">🔍</div>
+                        <div class="agent-info">
+                            <h3>Triage Agent</h3>
+                            <p>Sentiment Analysis</p>
+                        </div>
+                        <div class="activity-light"></div>
+                    </div>
+                    <div class="agent-card" id="agent-ops">
+                        <div class="agent-icon">📦</div>
+                        <div class="agent-info">
+                            <h3>Ops Researcher</h3>
+                            <p>Database Query</p>
+                        </div>
+                        <div class="activity-light"></div>
+                    </div>
+                    <div class="agent-card" id="agent-writer">
+                        <div class="agent-icon">✍️</div>
+                        <div class="agent-info">
+                            <h3>Writer Agent</h3>
+                            <p>Response Drafting</p>
+                        </div>
+                        <div class="activity-light"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Center Panel: Live Terminal -->
+            <section class="panel terminal-panel">
+                <h2>Execution Log</h2>
+                <div class="terminal-window" id="terminal">
+                    <!-- Logs will appear here -->
+                    <div class="log-line system">> System ready. Waiting for input...</div>
+                </div>
+            </section>
+
+            <!-- Right Panel: Result -->
+            <section class="panel result-panel">
+                <h2>Output Transmission</h2>
+                <div class="result-box" id="resultBox">
+                    <div class="placeholder">Waiting for agent consensus...</div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
